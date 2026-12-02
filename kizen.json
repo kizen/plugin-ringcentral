@@ -1,6 +1,6 @@
 {
   "name": "RingCentral",
-  "version": "1.4.2",
+  "version": "1.4.3",
   "api_name": "ringcentral",
   "description": "Make and receive calls with RingCentral",
   "categories": ["telephony_voice"],
