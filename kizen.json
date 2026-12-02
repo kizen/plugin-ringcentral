@@ -4,6 +4,8 @@
   "api_name": "ringcentral",
   "description": "Make and receive calls with RingCentral",
   "categories": ["telephony_voice"],
+  "is_beta": false,
+  "support_type": "kizen_supported",
   "release_branches": ["main"],
   "release_environments": ["dev", "prod"],
   "entry": "src/",
